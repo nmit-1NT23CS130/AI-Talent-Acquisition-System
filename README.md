@@ -105,13 +105,9 @@ XGBoost was selected based on its overall performance in the experiments.
 
 Candidates are ranked using a weighted scoring formula:
 
-[
-\text{Final Score} =
-0.55 \times \text{BERT Similarity} 
-
-+ 0.30 \times \text{TF-IDF Cosine Similarity}
-+ 0.15 \times \text{Confidence}
-  ]
+Final Score = (0.55 × BERT_similarity)
+            + (0.30 × TF-IDF_cosine_similarity)
+            + (0.15 × confidence)
 
 The formula combines semantic relevance, keyword similarity and confidence to calculate the final candidate ranking score.
 
